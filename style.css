@@ -1,0 +1,23 @@
+nav {
+  display: flex;
+  justify-content: justify-between;
+  gap: 10px;
+  background-color: lightgray;
+  padding: 1em;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: rgb(236, 161, 161);
+}
+
+.icons {
+  display: flex;
+  justify-content: content-left;
+  gap: 20px;
+}
